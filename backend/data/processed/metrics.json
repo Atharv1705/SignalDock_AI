@@ -1,0 +1,112 @@
+{
+  "total_analyses": 47,
+  "total_errors": 13,
+  "total_feedback": 4,
+  "feedback_positive": 4,
+  "feedback_negative": 0,
+  "retrieval_hits": 47,
+  "retrieval_misses": 0,
+  "top_score_sum": 41.036261766612355,
+  "context_quality_sum": 229,
+  "confidence_sum": 3766,
+  "confidence_history": [
+    82,
+    82,
+    80,
+    82,
+    83,
+    83,
+    81,
+    95,
+    82,
+    47,
+    47,
+    95,
+    59,
+    59,
+    74,
+    95,
+    95,
+    83,
+    77,
+    95,
+    95,
+    89,
+    89,
+    95,
+    59,
+    80,
+    95,
+    95,
+    95,
+    95,
+    97,
+    77,
+    89,
+    59,
+    85,
+    76,
+    59,
+    97,
+    82,
+    85,
+    45,
+    75,
+    58,
+    82,
+    82,
+    62,
+    93
+  ],
+  "response_times": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    23,
+    2
+  ],
+  "domain_counts": {
+    "database": 29,
+    "network": 32,
+    "cpu": 5
+  },
+  "hourly_volume": [
+    {
+      "hour": "2026-05-03T10",
+      "count": 7
+    },
+    {
+      "hour": "2026-05-03T11",
+      "count": 4
+    },
+    {
+      "hour": "2026-05-03T12",
+      "count": 8
+    },
+    {
+      "hour": "2026-05-03T16",
+      "count": 8
+    },
+    {
+      "hour": "2026-05-03T18",
+      "count": 11
+    },
+    {
+      "hour": "2026-05-03T19",
+      "count": 3
+    },
+    {
+      "hour": "2026-05-04T07",
+      "count": 3
+    },
+    {
+      "hour": "2026-05-07T12",
+      "count": 3
+    }
+  ],
+  "started_at": "2026-05-03T10:26:02.847Z",
+  "last_updated": "2026-05-07T12:22:43.531Z"
+}

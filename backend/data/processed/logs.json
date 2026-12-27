@@ -1,0 +1,1088 @@
+[
+  {
+    "id": "2dd92a0e-67ba-47c7-baf1-771ecb6007bb",
+    "service": "database",
+    "level": "error",
+    "severity": "high",
+    "message": "Database connection pool exhausted",
+    "error_type": "ConnectionError",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T15:57:46.863Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "error",
+      "message": "Database connection pool exhausted",
+      "service": "database",
+      "source": "simulation",
+      "timestamp": "2026-04-19T15:57:46.863Z"
+    },
+    "normalized": "Database connection pool exhausted"
+  },
+  {
+    "id": "f90b00c4-d175-4185-9894-d12a8197d858",
+    "service": "database",
+    "level": "error",
+    "severity": "high",
+    "message": "PostgreSQL connection timeout after failover event",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T15:57:46.863Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "error",
+      "message": "PostgreSQL connection timeout after failover event",
+      "service": "database",
+      "source": "simulation",
+      "timestamp": "2026-04-19T15:57:46.863Z"
+    },
+    "normalized": "PostgreSQL connection timeout after failover event"
+  },
+  {
+    "id": "242b33c8-cf6b-4a7a-9e06-906996eddee0",
+    "service": "database",
+    "level": "critical",
+    "severity": "high",
+    "message": "Service unable to process requests because DB is unavailable",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T15:57:46.863Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "critical",
+      "message": "Service unable to process requests because DB is unavailable",
+      "service": "database",
+      "source": "simulation",
+      "timestamp": "2026-04-19T15:57:46.863Z"
+    },
+    "normalized": "Service unable to process requests because DB is unavailable"
+  },
+  {
+    "id": "5d220dc3-bacf-4f11-98b8-b6da4a4aad22",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "CPU usage at 88% across gateway pods",
+    "error_type": "HighCPUUsage",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T16:09:08.103Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "warning",
+      "message": "CPU usage at 88% across gateway pods",
+      "service": "api-gateway",
+      "source": "simulation",
+      "timestamp": "2026-04-19T16:09:08.103Z"
+    },
+    "normalized": "CPU usage at 88% across gateway pods"
+  },
+  {
+    "id": "eb0fb4e5-407a-4016-9825-ef780227a406",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Request latency exceeded timeout budget during CPU saturation",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T16:09:08.103Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "error",
+      "message": "Request latency exceeded timeout budget during CPU saturation",
+      "service": "api-gateway",
+      "source": "simulation",
+      "timestamp": "2026-04-19T16:09:08.103Z"
+    },
+    "normalized": "Request latency exceeded timeout budget during CPU saturation"
+  },
+  {
+    "id": "408730d5-19b5-4d8e-b3c7-0f40d70a6fbf",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "5xx responses increased after autoscaling lagged behind traffic",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T16:09:08.103Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "critical",
+      "message": "5xx responses increased after autoscaling lagged behind traffic",
+      "service": "api-gateway",
+      "source": "simulation",
+      "timestamp": "2026-04-19T16:09:08.103Z"
+    },
+    "normalized": "5xx responses increased after autoscaling lagged behind traffic"
+  },
+  {
+    "id": "3ae2e1be-7cef-4b40-8fa2-8bd20cd8743a",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "CPU usage at 88% across gateway pods",
+    "normalized": "api-gateway CPU usage at 88% across gateway pods",
+    "error_type": "HighCPUUsage",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T08:49:35.682Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"CPU usage at 88% across gateway pods\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T08:49:35.682Z\"}"
+  },
+  {
+    "id": "3bcece23-ddd0-4499-a9cd-442d89f7291f",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Request latency exceeded timeout budget during CPU saturation",
+    "normalized": "api-gateway Request latency exceeded timeout budget during CPU saturation",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T08:49:35.682Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Request latency exceeded timeout budget during CPU saturation\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T08:49:35.682Z\"}"
+  },
+  {
+    "id": "96dfcac1-527e-443a-93f2-d335a911a9de",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "5xx responses increased after autoscaling lagged behind traffic",
+    "normalized": "api-gateway 5xx responses increased after autoscaling lagged behind traffic",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T08:49:35.682Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"5xx responses increased after autoscaling lagged behind traffic\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T08:49:35.682Z\"}"
+  },
+  {
+    "id": "ad6652a1-1b03-4d45-b08d-655c3f7c1d06",
+    "service": "test",
+    "level": "error",
+    "severity": "high",
+    "message": "test connection error",
+    "normalized": "test test connection error",
+    "error_type": "ConnectionError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T10:30:28.841Z",
+    "metadata": null,
+    "source": "manual",
+    "raw": "{\"message\":\"test connection error\",\"level\":\"error\",\"service\":\"test\"}"
+  },
+  {
+    "id": "566952aa-cca5-4f8f-8322-9e5fb5f08c89",
+    "service": "test",
+    "level": "error",
+    "severity": "high",
+    "message": "batch test",
+    "normalized": "test batch test",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T10:30:28.861Z",
+    "metadata": null,
+    "source": "manual",
+    "raw": "{\"message\":\"batch test\",\"level\":\"error\",\"service\":\"test\"}"
+  },
+  {
+    "id": "0879de54-9de8-4afc-ac69-d82981e43ce2",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "[/test] Elevated latency observed for api-gateway",
+    "normalized": "api-gateway [/test] Elevated latency observed for api-gateway",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T10:30:28.870Z",
+    "metadata": {
+      "source": "cloudwatch"
+    },
+    "source": "cloudwatch",
+    "raw": "{\"service\":\"api-gateway\",\"level\":\"warning\",\"source\":\"cloudwatch\",\"message\":\"[/test] Elevated latency observed for api-gateway\"}"
+  },
+  {
+    "id": "87bfee82-36a0-451c-87d4-496ade287b8e",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "[/test] Connection timeout to downstream database",
+    "normalized": "api-gateway [/test] Connection timeout to downstream database",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T10:30:28.870Z",
+    "metadata": {
+      "source": "cloudwatch"
+    },
+    "source": "cloudwatch",
+    "raw": "{\"service\":\"api-gateway\",\"level\":\"error\",\"source\":\"cloudwatch\",\"message\":\"[/test] Connection timeout to downstream database\"}"
+  },
+  {
+    "id": "1792b7b9-4ee7-45cd-99da-61c15c8bd877",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "[/test] Error budget consumed due to elevated 5xx responses",
+    "normalized": "api-gateway [/test] Error budget consumed due to elevated 5xx responses",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T10:30:28.870Z",
+    "metadata": {
+      "source": "cloudwatch"
+    },
+    "source": "cloudwatch",
+    "raw": "{\"service\":\"api-gateway\",\"level\":\"critical\",\"source\":\"cloudwatch\",\"message\":\"[/test] Error budget consumed due to elevated 5xx responses\"}"
+  },
+  {
+    "id": "449328eb-f0c9-4328-8a8c-96f590cf42c9",
+    "service": "test",
+    "level": "info",
+    "severity": "low",
+    "message": "stream test",
+    "normalized": "test stream test",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T10:30:28.877Z",
+    "metadata": null,
+    "source": "manual",
+    "raw": "{\"message\":\"stream test\",\"level\":\"info\",\"service\":\"test\"}"
+  },
+  {
+    "id": "9f0d8a6a-3afb-44a1-9b51-9b8fd1608af4",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "CPU usage at 88% across gateway pods",
+    "normalized": "api-gateway CPU usage at 88% across gateway pods",
+    "error_type": "HighCPUUsage",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T12:19:33.989Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"CPU usage at 88% across gateway pods\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T12:19:33.989Z\"}"
+  },
+  {
+    "id": "1862d91d-b03e-4fd8-8f41-5c7b9f093e88",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Request latency exceeded timeout budget during CPU saturation",
+    "normalized": "api-gateway Request latency exceeded timeout budget during CPU saturation",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T12:19:33.990Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Request latency exceeded timeout budget during CPU saturation\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T12:19:33.990Z\"}"
+  },
+  {
+    "id": "22b0c34d-520d-43eb-9271-9d377c8e9bab",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "5xx responses increased after autoscaling lagged behind traffic",
+    "normalized": "api-gateway 5xx responses increased after autoscaling lagged behind traffic",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T12:19:33.990Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"5xx responses increased after autoscaling lagged behind traffic\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T12:19:33.990Z\"}"
+  },
+  {
+    "id": "b4a95d58-c621-443f-8c22-bd380b978982",
+    "service": "worker-service",
+    "level": "warning",
+    "severity": "medium",
+    "message": "Worker memory climbed above 75%",
+    "normalized": "worker-service Worker memory climbed above 75%",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T12:19:39.573Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"Worker memory climbed above 75%\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T12:19:39.573Z\"}"
+  },
+  {
+    "id": "af8ebf14-57cd-4608-ab8a-5c8c88897d30",
+    "service": "worker-service",
+    "level": "error",
+    "severity": "high",
+    "message": "GC pressure increased while replay backlog was draining",
+    "normalized": "worker-service GC pressure increased while replay backlog was draining",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T12:19:39.573Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"GC pressure increased while replay backlog was draining\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T12:19:39.573Z\"}"
+  },
+  {
+    "id": "f87c38aa-6343-46a2-91c5-f7a5851aaec0",
+    "service": "worker-service",
+    "level": "critical",
+    "severity": "high",
+    "message": "OutOfMemoryError triggered in worker process",
+    "normalized": "worker-service OutOfMemoryError triggered in worker process",
+    "error_type": "OutOfMemoryError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T12:19:39.573Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"OutOfMemoryError triggered in worker process\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T12:19:39.573Z\"}"
+  },
+  {
+    "id": "a9e1159e-63dd-421a-9af3-853e4474524b",
+    "service": "database",
+    "level": "error",
+    "severity": "high",
+    "message": "Database connection pool exhausted",
+    "normalized": "database Database connection pool exhausted",
+    "error_type": "ConnectionError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T12:19:41.660Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Database connection pool exhausted\",\"service\":\"database\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T12:19:41.660Z\"}"
+  },
+  {
+    "id": "123c797f-8321-4565-b7ca-276d0a000a22",
+    "service": "database",
+    "level": "error",
+    "severity": "high",
+    "message": "PostgreSQL connection timeout after failover event",
+    "normalized": "database PostgreSQL connection timeout after failover event",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T12:19:41.660Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"PostgreSQL connection timeout after failover event\",\"service\":\"database\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T12:19:41.660Z\"}"
+  },
+  {
+    "id": "3e0b1827-67b6-4651-8293-c08ec1a6e197",
+    "service": "database",
+    "level": "critical",
+    "severity": "high",
+    "message": "Service unable to process requests because DB is unavailable",
+    "normalized": "database Service unable to process requests because DB is unavailable",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T12:19:41.660Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"Service unable to process requests because DB is unavailable\",\"service\":\"database\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T12:19:41.660Z\"}"
+  },
+  {
+    "id": "d0ae8be9-9633-4698-a026-9ce0a7836ce5",
+    "service": "database",
+    "level": "error",
+    "severity": "high",
+    "message": "Database connection pool exhausted",
+    "normalized": "database Database connection pool exhausted",
+    "error_type": "ConnectionError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T13:42:16.046Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Database connection pool exhausted\",\"service\":\"database\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T13:42:16.046Z\"}"
+  },
+  {
+    "id": "9b73cb98-6186-4da5-b473-984449fe495e",
+    "service": "database",
+    "level": "error",
+    "severity": "high",
+    "message": "PostgreSQL connection timeout after failover event",
+    "normalized": "database PostgreSQL connection timeout after failover event",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T13:42:16.046Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"PostgreSQL connection timeout after failover event\",\"service\":\"database\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T13:42:16.046Z\"}"
+  },
+  {
+    "id": "a9f89453-0a1f-4b4a-897d-fd5759e4a8ce",
+    "service": "database",
+    "level": "critical",
+    "severity": "high",
+    "message": "Service unable to process requests because DB is unavailable",
+    "normalized": "database Service unable to process requests because DB is unavailable",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T13:42:16.046Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"Service unable to process requests because DB is unavailable\",\"service\":\"database\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T13:42:16.046Z\"}"
+  },
+  {
+    "id": "9d22e916-c624-45e4-a4e5-ad3f33c2e9a3",
+    "service": "worker-service",
+    "level": "warning",
+    "severity": "medium",
+    "message": "Worker memory climbed above 75%",
+    "normalized": "worker-service Worker memory climbed above 75%",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T13:42:20.326Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"Worker memory climbed above 75%\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T13:42:20.326Z\"}"
+  },
+  {
+    "id": "26aec87c-143c-4285-ac46-bd139bf37c88",
+    "service": "worker-service",
+    "level": "error",
+    "severity": "high",
+    "message": "GC pressure increased while replay backlog was draining",
+    "normalized": "worker-service GC pressure increased while replay backlog was draining",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T13:42:20.326Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"GC pressure increased while replay backlog was draining\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T13:42:20.326Z\"}"
+  },
+  {
+    "id": "792e3e86-76ed-45b3-8e95-762d66ce80df",
+    "service": "worker-service",
+    "level": "critical",
+    "severity": "high",
+    "message": "OutOfMemoryError triggered in worker process",
+    "normalized": "worker-service OutOfMemoryError triggered in worker process",
+    "error_type": "OutOfMemoryError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T13:42:20.326Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"OutOfMemoryError triggered in worker process\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T13:42:20.326Z\"}"
+  },
+  {
+    "id": "ba7d2eb5-8cf2-4b5d-b378-3c333f2c2e0e",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "CPU usage at 88% across gateway pods",
+    "normalized": "api-gateway CPU usage at 88% across gateway pods",
+    "error_type": "HighCPUUsage",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T13:42:23.345Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"CPU usage at 88% across gateway pods\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T13:42:23.345Z\"}"
+  },
+  {
+    "id": "eee27760-9045-4410-97ef-fcd03af28315",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Request latency exceeded timeout budget during CPU saturation",
+    "normalized": "api-gateway Request latency exceeded timeout budget during CPU saturation",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T13:42:23.345Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Request latency exceeded timeout budget during CPU saturation\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T13:42:23.345Z\"}"
+  },
+  {
+    "id": "3a9e935c-f601-488d-acc3-3728c0ea7900",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "5xx responses increased after autoscaling lagged behind traffic",
+    "normalized": "api-gateway 5xx responses increased after autoscaling lagged behind traffic",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T13:42:23.345Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"5xx responses increased after autoscaling lagged behind traffic\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T13:42:23.345Z\"}"
+  },
+  {
+    "id": "35c5d1f1-f690-4f90-a2d3-a6d8b802d33e",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "CPU usage at 88% across gateway pods",
+    "normalized": "api-gateway CPU usage at 88% across gateway pods",
+    "error_type": "HighCPUUsage",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:00.471Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"CPU usage at 88% across gateway pods\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:00.471Z\"}"
+  },
+  {
+    "id": "347569c0-2f1f-4afc-9d70-935c59826fa6",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Request latency exceeded timeout budget during CPU saturation",
+    "normalized": "api-gateway Request latency exceeded timeout budget during CPU saturation",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:00.471Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Request latency exceeded timeout budget during CPU saturation\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:00.471Z\"}"
+  },
+  {
+    "id": "230ff171-2f2e-4375-b6ba-f4f5d6ce98b5",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "5xx responses increased after autoscaling lagged behind traffic",
+    "normalized": "api-gateway 5xx responses increased after autoscaling lagged behind traffic",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:00.471Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"5xx responses increased after autoscaling lagged behind traffic\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:00.471Z\"}"
+  },
+  {
+    "id": "7b533cb1-d811-40ac-9a4e-d6f9a2b28962",
+    "service": "worker-service",
+    "level": "warning",
+    "severity": "medium",
+    "message": "Worker memory climbed above 75%",
+    "normalized": "worker-service Worker memory climbed above 75%",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:06.630Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"Worker memory climbed above 75%\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:06.630Z\"}"
+  },
+  {
+    "id": "220a0053-ae6d-46a1-a7f6-76ba33eae04d",
+    "service": "worker-service",
+    "level": "error",
+    "severity": "high",
+    "message": "GC pressure increased while replay backlog was draining",
+    "normalized": "worker-service GC pressure increased while replay backlog was draining",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:06.630Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"GC pressure increased while replay backlog was draining\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:06.630Z\"}"
+  },
+  {
+    "id": "416c76bc-6011-4b78-91b2-a2c10a1438a1",
+    "service": "worker-service",
+    "level": "critical",
+    "severity": "high",
+    "message": "OutOfMemoryError triggered in worker process",
+    "normalized": "worker-service OutOfMemoryError triggered in worker process",
+    "error_type": "OutOfMemoryError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:06.630Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"OutOfMemoryError triggered in worker process\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:06.630Z\"}"
+  },
+  {
+    "id": "cef74f85-cfe0-4803-bcc5-91597dee5622",
+    "service": "worker-service",
+    "level": "warning",
+    "severity": "medium",
+    "message": "Worker memory climbed above 75%",
+    "normalized": "worker-service Worker memory climbed above 75%",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:13.662Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"Worker memory climbed above 75%\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:13.662Z\"}"
+  },
+  {
+    "id": "025942eb-a2b5-47f4-be0b-f2397ad1d597",
+    "service": "worker-service",
+    "level": "error",
+    "severity": "high",
+    "message": "GC pressure increased while replay backlog was draining",
+    "normalized": "worker-service GC pressure increased while replay backlog was draining",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:13.662Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"GC pressure increased while replay backlog was draining\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:13.662Z\"}"
+  },
+  {
+    "id": "540e5305-1f76-46a5-99ec-06c49be13c21",
+    "service": "worker-service",
+    "level": "critical",
+    "severity": "high",
+    "message": "OutOfMemoryError triggered in worker process",
+    "normalized": "worker-service OutOfMemoryError triggered in worker process",
+    "error_type": "OutOfMemoryError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:13.662Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"OutOfMemoryError triggered in worker process\",\"service\":\"worker-service\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:13.662Z\"}"
+  },
+  {
+    "id": "6b66cdc3-cf88-4b36-a9d0-ee6dbe79687e",
+    "service": "database",
+    "level": "error",
+    "severity": "high",
+    "message": "Database connection pool exhausted",
+    "normalized": "database Database connection pool exhausted",
+    "error_type": "ConnectionError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:19.220Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Database connection pool exhausted\",\"service\":\"database\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:19.220Z\"}"
+  },
+  {
+    "id": "9a327199-d81b-48ba-990d-0891f61ca3cb",
+    "service": "database",
+    "level": "error",
+    "severity": "high",
+    "message": "PostgreSQL connection timeout after failover event",
+    "normalized": "database PostgreSQL connection timeout after failover event",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:19.221Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"PostgreSQL connection timeout after failover event\",\"service\":\"database\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:19.221Z\"}"
+  },
+  {
+    "id": "5983bb9b-f2cb-4e30-9537-6711b23ea9d0",
+    "service": "database",
+    "level": "critical",
+    "severity": "high",
+    "message": "Service unable to process requests because DB is unavailable",
+    "normalized": "database Service unable to process requests because DB is unavailable",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:19.221Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"Service unable to process requests because DB is unavailable\",\"service\":\"database\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:19.221Z\"}"
+  },
+  {
+    "id": "f6a93c24-42bc-4703-aa1a-66ea4bde7944",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "Elevated packet loss detected on upstream link",
+    "normalized": "api-gateway Elevated packet loss detected on upstream link",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:30.670Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"Elevated packet loss detected on upstream link\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:30.670Z\"}"
+  },
+  {
+    "id": "9f17fad2-36dc-42d1-a73f-bbf4ba6759e7",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Connection refused to downstream auth-service",
+    "normalized": "api-gateway Connection refused to downstream auth-service",
+    "error_type": "ConnectionError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:30.670Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Connection refused to downstream auth-service\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:30.670Z\"}"
+  },
+  {
+    "id": "5d2286ce-830d-4367-a30e-cd712b212dfa",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "Circuit breaker opened — all requests failing with 503",
+    "normalized": "api-gateway Circuit breaker opened — all requests failing with 503",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:41:30.670Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"Circuit breaker opened — all requests failing with 503\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:41:30.670Z\"}"
+  },
+  {
+    "id": "5371d980-98f5-4572-b226-4f59fadee405",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "Elevated packet loss detected on upstream link",
+    "normalized": "api-gateway Elevated packet loss detected on upstream link",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:42:32.1505338Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"timestamp\":\"2026-05-03T16:42:32.1505338Z\",\"message\":\"Elevated packet loss detected on upstream link\",\"source\":\"simulation\",\"level\":\"warning\",\"service\":\"api-gateway\"}"
+  },
+  {
+    "id": "fa24ca64-5751-462a-a8b5-96ec1f15aac9",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Connection refused to downstream auth-service",
+    "normalized": "api-gateway Connection refused to downstream auth-service",
+    "error_type": "ConnectionError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:42:32.1778645Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"timestamp\":\"2026-05-03T16:42:32.1778645Z\",\"message\":\"Connection refused to downstream auth-service\",\"source\":\"simulation\",\"level\":\"error\",\"service\":\"api-gateway\"}"
+  },
+  {
+    "id": "c06a9631-8f65-4d70-a177-25c67dd38e9b",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "Circuit breaker opened - all requests failing with 503",
+    "normalized": "api-gateway Circuit breaker opened - all requests failing with 503",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:42:32.1778645Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"timestamp\":\"2026-05-03T16:42:32.1778645Z\",\"message\":\"Circuit breaker opened - all requests failing with 503\",\"source\":\"simulation\",\"level\":\"critical\",\"service\":\"api-gateway\"}"
+  },
+  {
+    "id": "4a249998-f2b5-437f-bc8e-b4d7f0acdb71",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "CPU usage at 88% across gateway pods",
+    "normalized": "api-gateway CPU usage at 88% across gateway pods",
+    "error_type": "HighCPUUsage",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:45:26.788Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"CPU usage at 88% across gateway pods\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:45:26.788Z\"}"
+  },
+  {
+    "id": "c9b94b99-c3a2-472c-9375-66451c631233",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Request latency exceeded timeout budget during CPU saturation",
+    "normalized": "api-gateway Request latency exceeded timeout budget during CPU saturation",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:45:26.788Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Request latency exceeded timeout budget during CPU saturation\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:45:26.788Z\"}"
+  },
+  {
+    "id": "378c6c44-21c3-42ea-9ac4-4634b12dbb6c",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "5xx responses increased after autoscaling lagged behind traffic",
+    "normalized": "api-gateway 5xx responses increased after autoscaling lagged behind traffic",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:45:26.788Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"5xx responses increased after autoscaling lagged behind traffic\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-03T16:45:26.788Z\"}"
+  },
+  {
+    "id": "537efdd8-0309-4ce3-8939-9004d61d5725",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "Elevated packet loss detected on upstream link",
+    "normalized": "api-gateway Elevated packet loss detected on upstream link",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:45:30.7700892Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"timestamp\":\"2026-05-03T16:45:30.7700892Z\",\"message\":\"Elevated packet loss detected on upstream link\",\"source\":\"simulation\",\"level\":\"warning\",\"service\":\"api-gateway\"}"
+  },
+  {
+    "id": "896a6965-aef1-41c8-9580-328cbc939388",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Connection refused to downstream auth-service",
+    "normalized": "api-gateway Connection refused to downstream auth-service",
+    "error_type": "ConnectionError",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:45:30.7835777Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"timestamp\":\"2026-05-03T16:45:30.7835777Z\",\"message\":\"Connection refused to downstream auth-service\",\"source\":\"simulation\",\"level\":\"error\",\"service\":\"api-gateway\"}"
+  },
+  {
+    "id": "9a775b59-333f-45a3-82cd-198ff9a50273",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "Circuit breaker opened - all requests failing with 503",
+    "normalized": "api-gateway Circuit breaker opened - all requests failing with 503",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-03T16:45:30.7835777Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"timestamp\":\"2026-05-03T16:45:30.7835777Z\",\"message\":\"Circuit breaker opened - all requests failing with 503\",\"source\":\"simulation\",\"level\":\"critical\",\"service\":\"api-gateway\"}"
+  },
+  {
+    "id": "ac86e9f8-c2d7-47a4-a076-37fd99cf5666",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "CPU usage at 88% across gateway pods",
+    "normalized": "api-gateway CPU usage at 88% across gateway pods",
+    "error_type": "HighCPUUsage",
+    "stack_trace": "",
+    "timestamp": "2026-05-04T06:26:47.886Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"CPU usage at 88% across gateway pods\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-04T06:26:47.886Z\"}"
+  },
+  {
+    "id": "0459f1a9-0836-4813-9269-e2d05f4204b9",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Request latency exceeded timeout budget during CPU saturation",
+    "normalized": "api-gateway Request latency exceeded timeout budget during CPU saturation",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-04T06:26:47.886Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Request latency exceeded timeout budget during CPU saturation\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-04T06:26:47.886Z\"}"
+  },
+  {
+    "id": "428bebf3-9e99-472e-8618-1aa3774a1727",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "5xx responses increased after autoscaling lagged behind traffic",
+    "normalized": "api-gateway 5xx responses increased after autoscaling lagged behind traffic",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-04T06:26:47.886Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"5xx responses increased after autoscaling lagged behind traffic\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-04T06:26:47.886Z\"}"
+  },
+  {
+    "id": "030129bc-2f7d-486e-9374-df934fb0aca1",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "CPU usage at 88% across gateway pods",
+    "normalized": "api-gateway CPU usage at 88% across gateway pods",
+    "error_type": "HighCPUUsage",
+    "stack_trace": "",
+    "timestamp": "2026-05-04T07:12:03.033Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"CPU usage at 88% across gateway pods\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-04T07:12:03.033Z\"}"
+  },
+  {
+    "id": "c749680f-da6d-471b-92d4-32e5f1df3647",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Request latency exceeded timeout budget during CPU saturation",
+    "normalized": "api-gateway Request latency exceeded timeout budget during CPU saturation",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-04T07:12:03.054Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Request latency exceeded timeout budget during CPU saturation\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-04T07:12:03.054Z\"}"
+  },
+  {
+    "id": "a6d63549-ead3-42c1-b64e-af3925307368",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "5xx responses increased after autoscaling lagged behind traffic",
+    "normalized": "api-gateway 5xx responses increased after autoscaling lagged behind traffic",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-04T07:12:03.054Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"5xx responses increased after autoscaling lagged behind traffic\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-04T07:12:03.054Z\"}"
+  },
+  {
+    "id": "c4b218be-cb73-4b8a-a628-17a48c3e246c",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "CPU usage at 88% across gateway pods",
+    "normalized": "api-gateway CPU usage at 88% across gateway pods",
+    "error_type": "HighCPUUsage",
+    "stack_trace": "",
+    "timestamp": "2026-05-07T12:16:35.226Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"warning\",\"message\":\"CPU usage at 88% across gateway pods\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-07T12:16:35.226Z\"}"
+  },
+  {
+    "id": "26dd9992-5311-4c53-b70c-a3ecb6bf2b4f",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Request latency exceeded timeout budget during CPU saturation",
+    "normalized": "api-gateway Request latency exceeded timeout budget during CPU saturation",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-05-07T12:16:35.227Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"error\",\"message\":\"Request latency exceeded timeout budget during CPU saturation\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-07T12:16:35.227Z\"}"
+  },
+  {
+    "id": "5eed1f2d-632f-45de-b94e-ec64a2643f40",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "5xx responses increased after autoscaling lagged behind traffic",
+    "normalized": "api-gateway 5xx responses increased after autoscaling lagged behind traffic",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-05-07T12:16:35.227Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": "{\"level\":\"critical\",\"message\":\"5xx responses increased after autoscaling lagged behind traffic\",\"service\":\"api-gateway\",\"source\":\"simulation\",\"timestamp\":\"2026-05-07T12:16:35.227Z\"}"
+  }
+]

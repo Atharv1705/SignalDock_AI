@@ -1,0 +1,128 @@
+[
+  {
+    "id": "2dd92a0e-67ba-47c7-baf1-771ecb6007bb",
+    "service": "database",
+    "level": "error",
+    "severity": "high",
+    "message": "Database connection pool exhausted",
+    "error_type": "ConnectionError",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T15:57:46.863Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "error",
+      "message": "Database connection pool exhausted",
+      "service": "database",
+      "source": "simulation",
+      "timestamp": "2026-04-19T15:57:46.863Z"
+    }
+  },
+  {
+    "id": "f90b00c4-d175-4185-9894-d12a8197d858",
+    "service": "database",
+    "level": "error",
+    "severity": "high",
+    "message": "PostgreSQL connection timeout after failover event",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T15:57:46.863Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "error",
+      "message": "PostgreSQL connection timeout after failover event",
+      "service": "database",
+      "source": "simulation",
+      "timestamp": "2026-04-19T15:57:46.863Z"
+    }
+  },
+  {
+    "id": "242b33c8-cf6b-4a7a-9e06-906996eddee0",
+    "service": "database",
+    "level": "critical",
+    "severity": "high",
+    "message": "Service unable to process requests because DB is unavailable",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T15:57:46.863Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "critical",
+      "message": "Service unable to process requests because DB is unavailable",
+      "service": "database",
+      "source": "simulation",
+      "timestamp": "2026-04-19T15:57:46.863Z"
+    }
+  },
+  {
+    "id": "5d220dc3-bacf-4f11-98b8-b6da4a4aad22",
+    "service": "api-gateway",
+    "level": "warning",
+    "severity": "medium",
+    "message": "CPU usage at 88% across gateway pods",
+    "error_type": "HighCPUUsage",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T16:09:08.103Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "warning",
+      "message": "CPU usage at 88% across gateway pods",
+      "service": "api-gateway",
+      "source": "simulation",
+      "timestamp": "2026-04-19T16:09:08.103Z"
+    }
+  },
+  {
+    "id": "eb0fb4e5-407a-4016-9825-ef780227a406",
+    "service": "api-gateway",
+    "level": "error",
+    "severity": "high",
+    "message": "Request latency exceeded timeout budget during CPU saturation",
+    "error_type": "TimeoutError",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T16:09:08.103Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "error",
+      "message": "Request latency exceeded timeout budget during CPU saturation",
+      "service": "api-gateway",
+      "source": "simulation",
+      "timestamp": "2026-04-19T16:09:08.103Z"
+    }
+  },
+  {
+    "id": "408730d5-19b5-4d8e-b3c7-0f40d70a6fbf",
+    "service": "api-gateway",
+    "level": "critical",
+    "severity": "high",
+    "message": "5xx responses increased after autoscaling lagged behind traffic",
+    "error_type": "Unknown",
+    "stack_trace": "",
+    "timestamp": "2026-04-19T16:09:08.103Z",
+    "metadata": {
+      "source": "simulation"
+    },
+    "source": "simulation",
+    "raw": {
+      "level": "critical",
+      "message": "5xx responses increased after autoscaling lagged behind traffic",
+      "service": "api-gateway",
+      "source": "simulation",
+      "timestamp": "2026-04-19T16:09:08.103Z"
+    }
+  }
+]

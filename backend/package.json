@@ -1,0 +1,27 @@
+{
+  "name": "ai-devops-backend",
+  "version": "1.0.0",
+  "description": "AI DevOps Incident Intelligence System - Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build:incidents": "node scripts/build-incidents-dataset.js",
+    "convert:hdfs": "node scripts/convertHDFS.js",
+    "expand-dataset": "node scripts/expand-dataset.js",
+    "ingest": "node scripts/ingest-all-datasets.js",
+    "ingest:embed": "node scripts/ingest-all-datasets.js --embed",
+    "ingest:merge": "node scripts/ingest-all-datasets.js --merge",
+    "ingest:merge:embed": "node scripts/ingest-all-datasets.js --merge --embed",
+    "ingest:large": "node scripts/ingest-all-datasets.js --limit 300",
+    "ingest:large:embed": "node scripts/ingest-all-datasets.js --limit 300 --embed",
+    "rebuild-index": "node -e \"require('./services/vectorStore').rebuildIndex()\""
+  },
+  "dependencies": {
+    "axios": "^1.15.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "uuid": "^10.0.0"
+  }
+}

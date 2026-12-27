@@ -1,0 +1,52 @@
+[
+  {
+    "id": "8b22d9dc-af02-4495-b15a-32ae6243e4c0",
+    "type": "CPU_HIGH",
+    "value": "95%",
+    "threshold": "85%",
+    "correlated_logs": 2,
+    "severity": "high",
+    "service": "api-gateway",
+    "timestamp": "2026-05-03T16:45:26.903Z"
+  },
+  {
+    "id": "c11c942e-9117-480c-8f0a-0ea04e70e0d3",
+    "type": "NETWORK_ERROR",
+    "value": "degraded",
+    "threshold": "healthy",
+    "correlated_logs": 3,
+    "severity": "medium",
+    "service": "api-gateway",
+    "timestamp": "2026-05-03T16:45:31.144Z"
+  },
+  {
+    "id": "27e58c40-b0c7-43bf-8f0c-5e9d3aa1c1f9",
+    "type": "CPU_HIGH",
+    "value": "95%",
+    "threshold": "85%",
+    "correlated_logs": 2,
+    "severity": "high",
+    "service": "api-gateway",
+    "timestamp": "2026-05-04T06:26:47.969Z"
+  },
+  {
+    "id": "311898bb-76f1-4e13-b301-f280c22b5212",
+    "type": "CPU_HIGH",
+    "value": "95%",
+    "threshold": "85%",
+    "correlated_logs": 2,
+    "severity": "high",
+    "service": "api-gateway",
+    "timestamp": "2026-05-04T07:12:03.525Z"
+  },
+  {
+    "id": "e1d35401-fef4-44da-9361-ab85cff82c89",
+    "type": "CPU_HIGH",
+    "value": "95%",
+    "threshold": "85%",
+    "correlated_logs": 2,
+    "severity": "high",
+    "service": "api-gateway",
+    "timestamp": "2026-05-07T12:16:38.726Z"
+  }
+]
